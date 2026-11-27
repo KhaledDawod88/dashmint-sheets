@@ -1,4 +1,4 @@
-# sheet-to-dashboard
+# dashmint-sheets
 
 Drop in a CSV or Excel file. Get one HTML dashboard with KPI cards, bar charts and a preview table.
 
