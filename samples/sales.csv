@@ -1,0 +1,61 @@
+Region,Product,Units,Revenue,Returns
+Giza,Modem,55,1430,0
+Luxor,Router,51,1377,4
+Alexandria,Router,16,1200,3
+Cairo,Modem,16,1440,3
+Cairo,Fiber Kit,20,960,5
+Tanta,Fiber Kit,12,840,0
+Alexandria,Router,76,2812,2
+Aswan,Modem,74,2590,4
+Giza,Fiber Kit,109,4687,0
+Luxor,Fiber Kit,86,3784,2
+Cairo,Fiber Kit,96,2688,4
+Cairo,Fiber Kit,31,2573,5
+Luxor,Extender,104,6240,3
+Luxor,Extender,51,2958,1
+Alexandria,Modem,15,870,4
+Aswan,SIM Pack,98,7546,2
+Luxor,Router,20,1700,3
+Alexandria,SIM Pack,24,1968,3
+Cairo,Router,102,6120,2
+Tanta,SIM Pack,81,6723,4
+Aswan,Router,112,3472,2
+Aswan,Router,12,708,5
+Luxor,Extender,41,2829,5
+Giza,Router,64,4160,1
+Luxor,Router,68,1836,1
+Giza,Modem,99,5049,3
+Aswan,Extender,15,615,3
+Aswan,Fiber Kit,40,1480,6
+Aswan,Fiber Kit,40,2920,2
+Tanta,Extender,34,1326,0
+Alexandria,Modem,34,1666,0
+Aswan,Fiber Kit,28,1484,2
+Cairo,Modem,58,5104,2
+Luxor,Fiber Kit,45,1620,5
+Luxor,Fiber Kit,88,2288,3
+Tanta,Fiber Kit,55,3850,3
+Aswan,Router,66,4686,0
+Alexandria,Router,31,2356,1
+Cairo,SIM Pack,81,2106,0
+Cairo,Fiber Kit,24,2112,0
+Giza,Fiber Kit,8,232,6
+Alexandria,Fiber Kit,53,2067,5
+Giza,SIM Pack,82,5412,3
+Cairo,Router,113,9266,3
+Aswan,Extender,44,1320,1
+Cairo,SIM Pack,99,5247,3
+Tanta,Modem,71,1562,1
+Luxor,SIM Pack,23,2047,0
+Luxor,SIM Pack,87,2697,5
+Giza,Fiber Kit,51,2091,2
+Alexandria,Fiber Kit,74,6216,2
+Tanta,Modem,83,3652,6
+Alexandria,Extender,99,4851,1
+Luxor,Extender,50,1150,0
+Giza,Extender,38,1672,5
+Luxor,SIM Pack,62,3968,2
+Cairo,Modem,18,882,3
+Alexandria,SIM Pack,31,2511,4
+Luxor,Router,66,4224,6
+Tanta,Router,111,3885,3
